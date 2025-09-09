@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>متجر إلكتروني - أفضل المنتجات بأفضل الأسعار</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <nav class="navbar">
+        <div class="nav-container">
+          <div class="nav-logo">
+            <h2>متجري</h2>
+          </div>
+          <ul class="nav-menu">
+            <li class="nav-item">
+              <a href="#home" class="nav-link">الرئيسية</a>
+            </li>
+            <li class="nav-item">
+              <a href="#products" class="nav-link">المنتجات</a>
+            </li>
+            <li class="nav-item">
+              <a href="#about" class="nav-link">من نحن</a>
+            </li>
+            <li class="nav-item">
+              <a href="#contact" class="nav-link">اتصل بنا</a>
+            </li>
+          </ul>
+          <div class="nav-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-container">
+        <div class="hero-content">
+          <h1 class="hero-title">اكتشف أفضل المنتجات</h1>
+          <p class="hero-description">
+            تسوق من آلاف المنتجات المميزة بأسعار تنافسية وجودة عالية
+          </p>
+          <div class="hero-buttons">
+            <a href="#products" class="btn btn-primary">تسوق الآن</a>
+            <a href="#about" class="btn btn-secondary">اعرف المزيد</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="hero-card">
+            <i class="fas fa-shopping-cart"></i>
+            <h3>تسوق آمن</h3>
+            <p>حماية كاملة لبياناتك</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+      <div class="container">
+        <h2 class="section-title">لماذا تختارنا؟</h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-shipping-fast"></i>
+            </div>
+            <h3>شحن سريع</h3>
+            <p>توصيل مجاني لجميع الطلبات خلال 24 ساعة</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <h3>أمان مضمون</h3>
+            <p>حماية كاملة لبياناتك ومدفوعاتك</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-headset"></i>
+            </div>
+            <h3>دعم فني 24/7</h3>
+            <p>فريق دعم متاح على مدار الساعة لمساعدتك</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-undo"></i>
+            </div>
+            <h3>إرجاع مجاني</h3>
+            <p>إمكانية إرجاع المنتجات خلال 30 يوم</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+      <div class="container">
+        <h2 class="section-title">منتجاتنا المميزة</h2>
+        <div class="products-grid">
+          <div class="product-card">
+            <div class="product-image">
+              <i class="fas fa-laptop"></i>
+            </div>
+            <div class="product-info">
+              <h3>لابتوب عالي الأداء</h3>
+              <p>معالج قوي وذاكرة عالية</p>
+              <div class="product-price">
+                <span class="price">2,500 ريال</span>
+                <span class="old-price">3,000 ريال</span>
+              </div>
+              <button class="btn btn-primary">أضف للسلة</button>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-image">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+            <div class="product-info">
+              <h3>هاتف ذكي متطور</h3>
+              <p>كاميرا احترافية وبطارية طويلة الأمد</p>
+              <div class="product-price">
+                <span class="price">1,200 ريال</span>
+                <span class="old-price">1,500 ريال</span>
+              </div>
+              <button class="btn btn-primary">أضف للسلة</button>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-image">
+              <i class="fas fa-headphones"></i>
+            </div>
+            <div class="product-info">
+              <h3>سماعات لاسلكية</h3>
+              <p>جودة صوت عالية ومقاومة للماء</p>
+              <div class="product-price">
+                <span class="price">300 ريال</span>
+                <span class="old-price">400 ريال</span>
+              </div>
+              <button class="btn btn-primary">أضف للسلة</button>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-image">
+              <i class="fas fa-camera"></i>
+            </div>
+            <div class="product-info">
+              <h3>كاميرا احترافية</h3>
+              <p>للمصورين المحترفين والمبتدئين</p>
+              <div class="product-price">
+                <span class="price">4,000 ريال</span>
+                <span class="old-price">5,000 ريال</span>
+              </div>
+              <button class="btn btn-primary">أضف للسلة</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="about-content">
+          <div class="about-text">
+            <h2>من نحن؟</h2>
+            <p>
+              نحن متجر إلكتروني رائد في المنطقة، نقدم أفضل المنتجات بأفضل
+              الأسعار. هدفنا هو توفير تجربة تسوق مميزة وآمنة لعملائنا الكرام.
+            </p>
+            <div class="stats">
+              <div class="stat">
+                <h3>10,000+</h3>
+                <p>عميل راضي</p>
+              </div>
+              <div class="stat">
+                <h3>50,000+</h3>
+                <p>منتج متاح</p>
+              </div>
+              <div class="stat">
+                <h3>99%</h3>
+                <p>معدل الرضا</p>
+              </div>
+            </div>
+          </div>
+          <div class="about-image">
+            <div class="about-card">
+              <i class="fas fa-award"></i>
+              <h3>جودة مضمونة</h3>
+              <p>جميع منتجاتنا مختبرة ومضمونة الجودة</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+      <div class="container">
+        <h2 class="section-title">آراء عملائنا</h2>
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <p>
+                "تجربة تسوق رائعة! المنتجات عالية الجودة والتوصيل سريع جداً."
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-info">
+                <h4>أحمد محمد</h4>
+                <span>عميل مميز</span>
+              </div>
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <p>
+                "خدمة عملاء ممتازة ودعم فني سريع. أنصح الجميع بالتسوق من هنا."
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-info">
+                <h4>سارة أحمد</h4>
+                <span>رائدة أعمال</span>
+              </div>
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <p>"أسعار تنافسية وجودة عالية. أفضل متجر إلكتروني جربته."</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-info">
+                <h4>محمد علي</h4>
+                <span>مطور برمجيات</span>
+              </div>
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">تواصل معنا</h2>
+        <div class="contact-content">
+          <div class="contact-info">
+            <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <h3>اتصل بنا</h3>
+                <p>+966 50 123 4567</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h3>راسلنا</h3>
+                <p>info@mystore.com</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h3>موقعنا</h3>
+                <p>الرياض، المملكة العربية السعودية</p>
+              </div>
+            </div>
+          </div>
+          <form class="contact-form">
+            <div class="form-group">
+              <input type="text" placeholder="الاسم الكامل" required />
+            </div>
+            <div class="form-group">
+              <input type="email" placeholder="البريد الإلكتروني" required />
+            </div>
+            <div class="form-group">
+              <textarea placeholder="رسالتك" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">إرسال الرسالة</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>متجري</h3>
+            <p>أفضل متجر إلكتروني للمنتجات المميزة</p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+          </div>
+          <div class="footer-section">
+            <h4>روابط سريعة</h4>
+            <ul>
+              <li><a href="#home">الرئيسية</a></li>
+              <li><a href="#products">المنتجات</a></li>
+              <li><a href="#about">من نحن</a></li>
+              <li><a href="#contact">اتصل بنا</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>خدماتنا</h4>
+            <ul>
+              <li><a href="#">الشحن والتوصيل</a></li>
+              <li><a href="#">الاستبدال والإرجاع</a></li>
+              <li><a href="#">الدعم الفني</a></li>
+              <li><a href="#">الأسئلة الشائعة</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>اشترك في النشرة</h4>
+            <p>احصل على آخر العروض والمنتجات الجديدة</p>
+            <div class="newsletter">
+              <input type="email" placeholder="بريدك الإلكتروني" />
+              <button type="submit">اشترك</button>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 متجري. جميع الحقوق محفوظة.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
